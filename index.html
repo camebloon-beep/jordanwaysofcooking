@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jordan Ways of Cooking | Good Vibes · Cheffy Foods · Langa, Cape Town</title>
+  <meta name="description" content="Jordan Ways of Cooking – premium open-air restaurant in Langa, Cape Town. Authentic South African braai meats, beef stew, vegan plates, warm community vibes." />
+  <link rel="stylesheet" href="css/design.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    /* Text-only menu cards on homepage */
+    .menu-card-text {
+      background: var(--white);
+      border-radius: var(--r-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      border-top: 3px solid var(--red);
+      transition: transform var(--ease), box-shadow var(--ease);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .menu-card-text:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+    .menu-card-text .card-tag {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .menu-card-text .card-tag.popular { color: #8a6000; }
+    .menu-card-text .card-tag.vegan   { color: #1a5c31; }
+    .menu-card-text h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin: 0;
+    }
+    .menu-card-text p {
+      font-size: 0.88rem;
+      color: #666;
+      line-height: 1.65;
+      flex: 1;
+    }
+    .menu-card-text .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1rem;
+      border-top: 1px solid var(--cream-2);
+      margin-top: 0.5rem;
+    }
+    .menu-card-text .card-price {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--red);
+    }
+
+    /* Gallery placeholder slots */
+    .g-placeholder {
+      background: var(--charcoal-3);
+      border: 2px dashed rgba(255,255,255,0.12);
+      border-radius: var(--r-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.2);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+
+  <!-- HEADER -->
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img class="logo-img" src="assets/images/logo.png" alt="Jordan Ways of Cooking Logo" />
+        <div class="logo-wordmark">
+          <span class="logo-top">Jordan Ways</span>
+          <span class="logo-sub">of Cooking</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image:url('assets/images/patio_hero.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-pill">Open in Langa, Cape Town</span>
+      <h1>Jordan Ways<br /><em>of Cooking</em></h1>
+      <em class="hero-tagline">Good Vibes &nbsp;·&nbsp; Indawoyabantu &nbsp;·&nbsp; Cheffy Foods</em>
+      <p class="hero-sub">Authentic South African cuisine crafted fresh every day,<br />served with warmth in the heart of Langa.</p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-primary">Explore Our Menu</a>
+        <a href="contact.html" class="btn btn-ghost">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images fade-up">
+          <img class="about-img-main" src="assets/images/chef.jpg"
+               alt="Chef Ntlalo Jordan plating up dishes" />
+          <img class="about-img-inset" src="assets/images/food2.jpg"
+               alt="Signature braai platter at Jordan Ways" />
+          <div class="about-quote">"Chef Jordan is a legend!" — Ryan S.</div>
+        </div>
+        <div class="fade-up delay-1">
+          <span class="section-eyebrow gold">Our Story</span>
+          <h2 class="section-title light">Born in Langa.<br />Built on Flavour.</h2>
+          <p class="section-body light">
+            Founded by internationally trained chef <strong style="color:var(--white)">Ntlalo Jordan</strong>, Jordan Ways of Cooking was created to give Langa a restaurant it could be proud of. Every dish is made fresh from scratch, every guest is welcomed like family — this is a place where community, culture and exceptional food all meet.
+          </p>
+          <div class="stats-row">
+            <div class="stat"><strong data-target="6" data-suffix="+">6+</strong><span>Years Serving</span></div>
+            <div class="stat"><strong data-target="4.4" data-suffix="">4.4</strong><span>Google Rating</span></div>
+            <div class="stat"><strong data-target="100" data-suffix="%">100%</strong><span>Fresh Made</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU HIGHLIGHTS -->
+  <section class="menu-preview">
+    <div class="container">
+      <div class="menu-header fade-up">
+        <div>
+          <span class="section-eyebrow">Taste the Best</span>
+          <h2 class="section-title">Signature Dishes</h2>
+        </div>
+        <a href="menu.html" class="btn btn-dark">Full Menu</a>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card-text fade-up delay-1">
+          <span class="card-tag signature">Signature</span>
+          <h3>Beef Stew &amp; Dumplings</h3>
+          <p>Slow-cooked rich stew with tender beef and fluffy homemade dumplings — the dish that keeps guests coming back.</p>
+          <div class="card-footer">
+            <span class="card-price">R 120–180</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+        <div class="menu-card-text fade-up delay-2">
+          <span class="card-tag popular">Fan Favourite</span>
+          <h3>Braai Meat Platter</h3>
+          <p>Marinated beef, chicken and ribs charcoal-grilled over an open flame — the ultimate South African feast.</p>
+          <div class="card-footer">
+            <span class="card-price">R 250–500+</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+        <div class="menu-card-text fade-up delay-3">
+          <span class="card-tag vegan">Vegan</span>
+          <h3>Pap, Stew &amp; Vegetables</h3>
+          <p>Creamy hand-stirred pap with a hearty vegetable stew. Reviewed as the "best pap" in Cape Town.</p>
+          <div class="card-footer">
+            <span class="card-price">R 100–150</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+        <div class="menu-card-text fade-up">
+          <span class="card-tag">Traditional</span>
+          <h3>Umleqwa (Free-Range Chicken)</h3>
+          <p>Authentic free-range chicken cooked the traditional way — juicy, tender and deeply satisfying.</p>
+          <div class="card-footer">
+            <span class="card-price">R 150–250</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+        <div class="menu-card-text fade-up delay-1">
+          <span class="card-tag">Classic</span>
+          <h3>Samp &amp; Beans</h3>
+          <p>A South African staple done right — slow-cooked overnight, creamy and full of deep flavour.</p>
+          <div class="card-footer">
+            <span class="card-price">R 80–150</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+        <div class="menu-card-text fade-up delay-2">
+          <span class="card-tag">Western</span>
+          <h3>Gourmet Burgers &amp; Ribs</h3>
+          <p>Juicy handmade beef burgers, slow-smoked pork ribs and beef lasagna for those craving a Western twist.</p>
+          <div class="card-footer">
+            <span class="card-price">R 150–300</span>
+            <a href="menu.html" class="btn btn-dark">See Menu</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="gallery-header fade-up">
+        <div>
+          <span class="section-eyebrow gold">The Vibe</span>
+          <h2 class="section-title light">Inside Jordan Ways</h2>
+        </div>
+        <a href="gallery.html" class="btn btn-ghost">Full Gallery</a>
+      </div>
+      <div class="gallery-grid fade-up delay-1">
+        <div class="g-item">
+          <img src="assets/images/patio.jpg" alt="JWC open-air patio, purple lighting" />
+          <div class="g-overlay">Open-air patio</div>
+        </div>
+        <div class="g-item">
+          <img src="assets/images/dining_real.jpg" alt="Guests dining at Jordan Ways of Cooking — long table, great atmosphere" />
+          <div class="g-overlay">Good times at JWC</div>
+        </div>
+        <div class="g-item">
+          <img src="assets/images/dining.jpg" alt="Guests dining at Jordan Ways with JWC wall sign" />
+          <div class="g-overlay">Good times at JWC</div>
+        </div>
+        <div class="g-item">
+          <img src="assets/images/food.jpg" alt="Grilled meats at Jordan Ways of Cooking" />
+          <div class="g-overlay">Grilled fresh daily</div>
+        </div>
+        <div class="g-item">
+          <img src="assets/images/food_platter.jpg" alt="Grilled meats and chips platter at Jordan Ways of Cooking" />
+          <div class="g-overlay">Fresh off the grill</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="fade-up" style="text-align:center;margin-bottom:3.5rem;">
+        <span class="section-eyebrow" style="justify-content:center;display:block;">Real Guests, Real Words</span>
+        <h2 class="section-title" style="margin:0 auto;">What People Are Saying</h2>
+      </div>
+      <div class="reviews-grid">
+
+        <div class="review-card fade-up delay-1">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"The food is exceptional! The vibe is fantastic. And the service very, very good — very friendly waiters. Only thing is, you must be willing to wait for your food. Definitely going back."</blockquote>
+          <div class="review-meta">
+            <div class="avatar">L</div>
+            <div><div class="reviewer-name">Lonwabo Billie</div><div class="reviewer-info">Google Review</div></div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up delay-2">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Absolutely amazing experience! Chef Jordan is a legend!!! Great food, brilliant service and an amazing venue!"</blockquote>
+          <div class="review-meta">
+            <div class="avatar">R</div>
+            <div><div class="reviewer-name">Ryan Shields</div><div class="reviewer-info">Local Guide · 210 reviews</div></div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up delay-3">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"JWC ticked all the boxes — meat lovers and the best vegan meal I have ever tasted in my life!"</blockquote>
+          <div class="review-meta">
+            <div class="avatar">S</div>
+            <div><div class="reviewer-name">Shivani Ghai</div><div class="reviewer-info">Local Guide · 33 reviews</div></div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"The food was premium, the atmosphere is elite. Will definitely go again and again."</blockquote>
+          <div class="review-meta">
+            <div class="avatar">N</div>
+            <div><div class="reviewer-name">Namhla Black</div><div class="reviewer-info">Local Guide · 18 reviews</div></div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up delay-1">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Loved the atmosphere and the decor. Best pap! Friendly but slow service — all food is made fresh."</blockquote>
+          <div class="review-meta">
+            <div class="avatar">I</div>
+            <div><div class="reviewer-name">Ishwari Thane</div><div class="reviewer-info">Local Guide · 116 reviews</div></div>
+          </div>
+        </div>
+
+        <div class="review-card fade-up delay-2">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Great food, people love it for its meat. Very clean and neat. Nice outside seating for chatting with friends and relaxing."</blockquote>
+          <div class="review-meta">
+            <div class="avatar">A</div>
+            <div><div class="reviewer-name">Angelo Landers</div><div class="reviewer-info">Local Guide · 92 reviews</div></div>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align:center;margin-top:3rem;">
+        <a href="reviews.html" class="btn btn-primary">Read All Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container fade-up">
+      <h2 class="section-title">Come Hungry. Leave Happy.</h2>
+      <p>547 Washington Street, Langa · Open daily 13:00–19:00 · Best after noon</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-ghost">Reserve a Table</a>
+        <a href="tel:0608285835" class="btn" style="background:var(--white);color:var(--red);">060 828 5835</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img class="footer-brand-logo" src="assets/images/logo.png" alt="JWC Logo" />
+          <p>Good Vibes · Indawoyabantu · Cheffy Foods.<br />Open-air dining in the heart of Langa, Cape Town — where every meal feels like home.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <ul>
+            <li><a href="https://www.facebook.com/JordanWaysofCooking" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/jordanwaysofcooking" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tripadvisor.co.za/Restaurant_Review-g312659-d17573817-Reviews-Jordan_Ways_of_Cooking-Cape_Town_Central_Western_Cape.html" target="_blank" rel="noopener">TripAdvisor</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li><a href="#">547 Washington Street, Langa</a></li>
+            <li><a href="#">Daily 13:00 – 19:00</a></li>
+            <li><a href="tel:0608285835">060 828 5835</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Jordan Ways of Cooking. All rights reserved.</p>
+        <p>Made with <span class="accent">love</span> for Langa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/premium.js"></script>
+
+</body>
+</html>

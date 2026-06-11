@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews | Jordan Ways of Cooking</title>
+  <meta name="description" content="Read real guest reviews of Jordan Ways of Cooking in Langa, Cape Town. See why people keep coming back." />
+  <link rel="stylesheet" href="css/design.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    .reviews-hero {
+      background: var(--red-dark);
+      padding: 9rem 0 5rem;
+      text-align: center;
+      color: var(--white);
+    }
+    .reviews-hero h1 { font-family: var(--font-display); font-size: clamp(2.5rem,5vw,4rem); }
+    .reviews-hero p  { color: rgba(255,255,255,0.7); margin-top: 0.75rem; }
+
+    .rating-summary {
+      background: var(--charcoal);
+      padding: 3rem 0;
+      color: var(--white);
+      text-align: center;
+    }
+    .rating-big {
+      font-size: 5rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .rating-stars { font-size: 2rem; color: var(--gold); letter-spacing: 0.1em; margin: 0.5rem 0; }
+    .rating-count { color: rgba(255,255,255,0.5); font-size: 0.9rem; }
+
+    .all-reviews { padding: 5rem 0; background: var(--cream); }
+    .reviews-big-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+    .review-card-lg {
+      background: var(--white);
+      border-radius: var(--r-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--red);
+      transition: transform var(--ease), box-shadow var(--ease);
+    }
+    .review-card-lg:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+    .review-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--red);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .rev-name { font-weight: 700; font-size: 0.95rem; }
+    .rev-info { font-size: 0.8rem; color: #999; }
+    .rev-stars { color: var(--gold); font-size: 0.95rem; margin-bottom: 0.75rem; }
+    .rev-text  { font-size: 0.95rem; color: #444; font-style: italic; line-height: 1.7; }
+    .rev-platform {
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      color: #bbb;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img class="logo-img" src="assets/images/logo.png" alt="Jordan Ways of Cooking" />
+        <div class="logo-wordmark">
+          <span class="logo-top">Jordan Ways</span>
+          <span class="logo-sub">of Cooking</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero" style="background:var(--red-dark);">
+    <span class="section-eyebrow gold" style="display:block;">Real People, Real Food</span>
+    <h1>What Our Guests Say</h1>
+    <p>Hundreds of satisfied guests &mdash; here are some of their stories.</p>
+  </div>
+
+  <div class="rating-summary">
+    <div class="rating-big">4.5</div>
+    <div class="rating-stars">★★★★½</div>
+    <div class="rating-count">Based on Google Reviews</div>
+  </div>
+
+  <section class="all-reviews">
+    <div class="container">
+      <div class="reviews-big-grid">
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">L</div>
+            <div><div class="rev-name">Lonwabo Billie</div><div class="rev-info">Google Review</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"The food is exceptional! The vibe is fantastic. And the service very very good, very friendly waiters. Only thing is, you must be willing to wait for your food — definitely going back. Best time to go is after 12."</p>
+          <div class="rev-platform">Google Maps</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">R</div>
+            <div><div class="rev-name">Ryan Shields</div><div class="rev-info">Local Guide · 210 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Absolutely amazing experience! Chef Jordan is a legend!!! Great food, brilliant service and an amazing venue! Keep up the great work!"</p>
+          <div class="rev-platform">Google Maps · 4 years ago</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">S</div>
+            <div><div class="rev-name">Shivani Ghai</div><div class="rev-info">Local Guide · 33 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"If you ever told me I could go to Langa and eat the best vegan meal I have ever tasted in my life I would believe it — after today! JWC was a master stroke. It ticked all the boxes of our 5-man party."</p>
+          <div class="rev-platform">Google Maps · 5 years ago</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">N</div>
+            <div><div class="rev-name">Namhla Black</div><div class="rev-info">Local Guide · 18 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"The food was premium, the atmosphere is elite, the music was a bit soft because we were sitting outside. I'd recommend having smaller tables so they can accommodate more people inside. Will definitely go again and again."</p>
+          <div class="rev-platform">Google Maps · 4 years ago</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">I</div>
+            <div><div class="rev-name">Ishwari Thane</div><div class="rev-info">Local Guide · 116 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"We visited with a guide from Langa. I enjoyed the food very much — stew with pap and veggies. Loved the atmosphere and the decor. Friendly but slow service — think all food was made fresh. Best pap!"</p>
+          <div class="rev-platform">Google Maps · Dine in R100–200</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">N</div>
+            <div><div class="rev-name">Nia Ngcime</div><div class="rev-info">Local Guide · 21 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★☆</div>
+          <p class="rev-text">"The food is good, music and vibes are great! The brunch experience is lovely — just maybe skip the sheep head 😅. Great value for money overall."</p>
+          <div class="rev-platform">Google Maps · Brunch · R500+</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">A</div>
+            <div><div class="rev-name">Angelo Landers</div><div class="rev-info">Local Guide · 92 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Jordan Ways of Cooking is a beautiful place in Langa. Great food, people love it for its meat. The staff is nice, very clean and neat place. Nice outside seating for chat with friends. I met the owner — inspiring story!"</p>
+          <div class="rev-platform">Google Maps · 6 years ago</div>
+        </div>
+
+        <div class="review-card-lg fade-up">
+          <div class="review-meta">
+            <div class="avatar">S</div>
+            <div><div class="rev-name">Squash Mvunyiswa</div><div class="rev-info">Local Guide · 7 reviews</div></div>
+          </div>
+          <div class="rev-stars">★★★★★</div>
+          <p class="rev-text">"Had a great time with my friends.... And the food is so delicious 👌"</p>
+          <div class="rev-platform">Google Maps · 5 years ago</div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:3.5rem;">
+        <a href="https://www.google.com/maps/place/Jordan+Ways+of+Cooking" target="_blank" rel="noopener" class="btn btn-primary">Leave a Google Review</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <p>&copy; 2026 Jordan Ways of Cooking. All rights reserved.</p>
+        <p>Made with <span class="accent">love</span> for Langa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/premium.js"></script>
+</body>
+</html>

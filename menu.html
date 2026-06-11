@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Jordan Ways of Cooking</title>
+  <meta name="description" content="Explore the full menu at Jordan Ways of Cooking — braai meats, beef stew, pap, vegan plates, and more authentic South African dishes." />
+  <link rel="stylesheet" href="css/design.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    /* ── Page header ── */
+    .page-hero {
+      background: var(--charcoal);
+      padding: 9rem 0 4rem;
+      text-align: center;
+      color: var(--white);
+    }
+    .page-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      margin-bottom: 0.5rem;
+    }
+    .page-hero p {
+      color: rgba(255,255,255,0.55);
+      font-size: 1rem;
+    }
+
+    /* ── Menu list page ── */
+    .menu-page { padding: 4rem 0 6rem; background: var(--cream); }
+
+    .menu-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem 5rem;
+      margin-top: 2rem;
+    }
+
+    .menu-category { }
+
+    .menu-cat-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 0.35rem;
+    }
+
+    .menu-cat-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      color: var(--charcoal);
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--red);
+    }
+
+    .dish-list { display: flex; flex-direction: column; }
+
+    .dish-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      gap: 1.5rem;
+    }
+    .dish-row:last-child { border-bottom: none; }
+
+    .dish-info h4 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .dish-info p {
+      font-size: 0.84rem;
+      color: #777;
+      line-height: 1.55;
+    }
+
+    .dish-price {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--red);
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+
+    .dish-tag {
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 0.18rem 0.55rem;
+      border-radius: 2rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .dish-tag.popular  { background: #fff3cd; color: #7a5800; }
+    .dish-tag.vegan    { background: #d4edda; color: #1a5c31; }
+    .dish-tag.signature { background: rgba(192,35,42,0.1); color: var(--red); }
+
+    .menu-note {
+      margin-top: 3.5rem;
+      padding: 1.25rem 1.5rem;
+      background: var(--cream-2);
+      border-radius: var(--r-md);
+      border-left: 3px solid var(--red);
+      font-size: 0.85rem;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .menu-two-col { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+
+  <!-- HEADER -->
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img class="logo-img" src="assets/images/logo.png" alt="Jordan Ways of Cooking" />
+        <div class="logo-wordmark">
+          <span class="logo-top">Jordan Ways</span>
+          <span class="logo-sub">of Cooking</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <span class="section-eyebrow gold" style="display:block;justify-content:center;">What We Serve</span>
+    <h1>Our Menu</h1>
+    <p>Crafted fresh every day &mdash; best enjoyed after 12 noon.</p>
+  </div>
+
+  <!-- MENU CONTENT -->
+  <section class="menu-page">
+    <div class="container">
+      <div class="menu-two-col">
+
+        <!-- Traditional South African -->
+        <div class="menu-category">
+          <div class="menu-cat-label">Category</div>
+          <h2 class="menu-cat-title">Traditional South African</h2>
+          <div class="dish-list">
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Beef Stew &amp; Dumplings <span class="dish-tag popular">Popular</span></h4>
+                <p>Slow-cooked rich stew with tender beef and fluffy homemade dumplings — the dish that keeps guests coming back.</p>
+              </div>
+              <span class="dish-price">R 120–180</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Pap, Stew &amp; Vegetables <span class="dish-tag vegan">Vegan</span></h4>
+                <p>Creamy hand-stirred pap with a hearty vegetable stew. Reviewed as the "best pap" in Cape Town.</p>
+              </div>
+              <span class="dish-price">R 100–150</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Samp &amp; Beans</h4>
+                <p>A South African staple — slow-cooked overnight until creamy and full of deep flavour.</p>
+              </div>
+              <span class="dish-price">R 80–130</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Umleqwa (Free-Range Chicken) <span class="dish-tag popular">Popular</span></h4>
+                <p>Authentic free-range chicken cooked the traditional way — juicy, tender and deeply satisfying.</p>
+              </div>
+              <span class="dish-price">R 150–250</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Sheep Head (Smiley)</h4>
+                <p>A classic township delicacy for the adventurous diner. A true Langa experience.</p>
+              </div>
+              <span class="dish-price">R 120–200</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Braai & Grills -->
+        <div class="menu-category">
+          <div class="menu-cat-label">Category</div>
+          <h2 class="menu-cat-title">Braai &amp; Grills</h2>
+          <div class="dish-list">
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Braai Meat Platter <span class="dish-tag popular">Popular</span> <span class="dish-tag signature">Signature</span></h4>
+                <p>A generous selection of marinated beef, chicken and lamb, charcoal-grilled over an open flame.</p>
+              </div>
+              <span class="dish-price">R 250–500+</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>BBQ Pork Ribs</h4>
+                <p>Slow-smoked ribs glazed in a rich, tangy BBQ sauce — fall-off-the-bone tender.</p>
+              </div>
+              <span class="dish-price">R 180–280</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Grilled Chicken Pieces</h4>
+                <p>Marinated overnight in a spiced herb blend, then grilled over open coals until perfectly charred.</p>
+              </div>
+              <span class="dish-price">R 120–200</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Mixed Kebab Skewers</h4>
+                <p>Seasoned beef and chicken threaded on skewers, grilled and served with chakalaka.</p>
+              </div>
+              <span class="dish-price">R 140–220</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Western Favourites -->
+        <div class="menu-category">
+          <div class="menu-cat-label">Category</div>
+          <h2 class="menu-cat-title">Western Favourites</h2>
+          <div class="dish-list">
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Gourmet Beef Burger</h4>
+                <p>Juicy handmade patty, fresh toppings and house sauce on a toasted brioche bun.</p>
+              </div>
+              <span class="dish-price">R 130–180</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Beef Lasagna</h4>
+                <p>Layers of rich bolognese and béchamel, oven-baked golden and served piping hot.</p>
+              </div>
+              <span class="dish-price">R 130–180</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Chicken Salad</h4>
+                <p>Grilled chicken breast, crisp greens, house dressing — a lighter option done well.</p>
+              </div>
+              <span class="dish-price">R 100–150</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sides & Drinks -->
+        <div class="menu-category">
+          <div class="menu-cat-label">Category</div>
+          <h2 class="menu-cat-title">Sides &amp; Drinks</h2>
+          <div class="dish-list">
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Chakalaka</h4>
+                <p>Spiced vegetable relish — the perfect accompaniment to any braai or stew.</p>
+              </div>
+              <span class="dish-price">R 30–50</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Chips (French Fries)</h4>
+                <p>Crispy, golden fries seasoned in-house.</p>
+              </div>
+              <span class="dish-price">R 40–60</span>
+            </div>
+            <div class="dish-row">
+              <div class="dish-info">
+                <h4>Soft Drinks &amp; Juices</h4>
+                <p>Full range of cold drinks, still and sparkling water, fruit juices. No alcohol license.</p>
+              </div>
+              <span class="dish-price">R 20–35</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="menu-note">
+        All prices are approximate and subject to change. Menu items depend on daily availability — we cook everything fresh, so some dishes may take a little longer. The best time to visit is after 12:00 noon. For large group bookings or events, please <a href="contact.html" style="color:var(--red);font-weight:600;">contact us in advance</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <p>&copy; 2026 Jordan Ways of Cooking. All rights reserved.</p>
+        <p>Made with <span class="accent">love</span> for Langa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/premium.js"></script>
+
+</body>
+</html>

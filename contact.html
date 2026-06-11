@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Reservations | Jordan Ways of Cooking</title>
+  <meta name="description" content="Find us at 547 Washington Street, Langa. Open Mon–Sun 13:00–19:00. Call 060 828 5835 or make a reservation online." />
+  <link rel="stylesheet" href="css/design.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    .contact-hero {
+      background: linear-gradient(135deg, var(--red-dark) 0%, var(--charcoal) 100%);
+      padding: 9rem 0 5rem;
+      text-align: center;
+      color: var(--white);
+    }
+    .contact-hero h1 { font-family: var(--font-display); font-size: clamp(2.5rem,5vw,4rem); }
+    .contact-hero p  { color: rgba(255,255,255,0.65); margin-top: 0.75rem; }
+
+    .full-contact { padding: 5rem 0; background: var(--charcoal); }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img class="logo-img" src="assets/images/logo.png" alt="Jordan Ways of Cooking" />
+        <div class="logo-wordmark">
+          <span class="logo-top">Jordan Ways</span>
+          <span class="logo-sub">of Cooking</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero" style="background:linear-gradient(135deg,var(--red-dark) 0%,var(--charcoal) 100%);">
+    <span class="section-eyebrow gold" style="display:block;">Come Visit Us</span>
+    <h1>Contact &amp; Reservations</h1>
+    <p>We&rsquo;d love to have you. Come hungry!</p>
+  </div>
+
+  <section class="contact-section" style="padding:5rem 0;">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <span class="section-label" style="color:var(--gold);">Find Us</span>
+          <h2 class="section-title">Visit Jordan Ways</h2>
+          <p class="section-sub">Open every day. Best time to arrive is after 12 noon — we cook everything fresh, and great food is never rushed.</p>
+          <ul class="info-list">
+            <li class="info-item">
+              <div class="info-icon">&#9679;</div>
+              <div><div class="info-label">Address</div><div class="info-value">547 Washington Street, Langa, 7455, Cape Town<br /><small style="color:rgba(255,255,255,0.4)">(Opposite the Langa Clinic)</small></div></div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon">&#9679;</div>
+              <div><div class="info-label">Hours</div><div class="info-value">Monday &ndash; Sunday: 13:00 &ndash; 19:00<br /><small style="color:rgba(255,255,255,0.4)">Best time to arrive: after 12:00 noon</small></div></div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon">&#9679;</div>
+              <div><div class="info-label">Phone</div><div class="info-value"><a href="tel:0608285835" style="color:var(--gold);text-decoration:none;">060 828 5835</a></div></div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon">&#9679;</div>
+              <div><div class="info-label">Price Range</div><div class="info-value">R 100 &ndash; R 500+<br /><small style="color:rgba(255,255,255,0.4)">No alcohol license &middot; Soft drinks available</small></div></div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon">&#9679;</div>
+              <div>
+                <div class="info-label">Follow Us</div>
+                <div style="display:flex;gap:0.75rem;margin-top:0.4rem;flex-wrap:wrap;">
+                  <a href="https://www.facebook.com/JordanWaysofCooking" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;font-size:0.9rem;">Facebook &nearr;</a>
+                  <a href="https://www.instagram.com/jordanwaysofcooking" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;font-size:0.9rem;">Instagram &nearr;</a>
+                  <a href="https://www.tripadvisor.co.za/Restaurant_Review-g312659-d17573817-Reviews-Jordan_Ways_of_Cooking-Cape_Town_Central_Western_Cape.html" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;font-size:0.9rem;">TripAdvisor &nearr;</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=547+Washington+Street+Langa+Cape+Town+7455&output=embed&z=15"
+              title="Jordan Ways of Cooking location"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <h3>Make a Reservation</h3>
+          <form id="reservation-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" placeholder="Last name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+27 ..." />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time</label>
+                <select id="time" name="time">
+                  <option>13:00</option>
+                  <option>14:00</option>
+                  <option>15:00</option>
+                  <option>16:00</option>
+                  <option>17:00</option>
+                  <option>18:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests">
+                <option>1 Person</option>
+                <option selected>2 People</option>
+                <option>3–4 People</option>
+                <option>5–8 People</option>
+                <option>9–15 People</option>
+                <option>Group of 16+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <textarea id="message" name="message" placeholder="Any dietary requirements, special occasions or requests..."></textarea>
+            </div>
+            <button type="submit" id="submit-btn" class="btn-form">Reserve My Table</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="Jordan Ways of Cooking"
+               onerror="this.style.display='none'" />
+          <p>Good Vibes · Indawoyabantu · Cheffy Foods.<br />Open-air dining in the heart of Langa, Cape Town — where every meal feels like home.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.facebook.com/JordanWaysofCooking" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/p/Ct092o6tMEP/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tripadvisor.co.za/Restaurant_Review-g312659-d17573817-Reviews-Jordan_Ways_of_Cooking-Cape_Town_Central_Western_Cape.html" target="_blank" rel="noopener">TripAdvisor</a></li>
+            <li><a href="tel:0608285835">060 828 5835</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Jordan Ways of Cooking. All rights reserved.</p>
+        <p>Made with <span>♥</span> for Langa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('reservation-form')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.textContent = '✓ Request Sent! We will confirm your table shortly.';
+      btn.style.background = '#2a9d59';
+      btn.disabled = true;
+    });
+  </script>
+  <script src="js/premium.js"></script>
+</body>
+</html>
